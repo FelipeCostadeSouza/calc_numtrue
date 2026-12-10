@@ -3,7 +3,7 @@
 # CN-2026
 Cálculo Numérico 2026
 
-**Gabriel Moreno Miranda da Silva**
+**Felipe Costa de Souza**
 
 Os arquivos abaixo estão separados por parte da matéria, na ordem sugerida de estudo.
 
