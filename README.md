@@ -35,4 +35,4 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 
 | Ordem | Arquivo | Conteúdo |
 |:---:|---|---|
-| 4.1 | [Literatura Matemática](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Literatura_matem%C3%A1tica) |  |
+| 4.1 | [Literatura Matemática](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Literatura_matem%C3%A1tica) | Livro que ensina matemática para estudantes do ensino médio/superior |
