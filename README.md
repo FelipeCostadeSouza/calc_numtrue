@@ -15,7 +15,7 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 |:---:|---|---|
 | 1.1 | [Atividade 1](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/atividade1_calc_num1.ipynb) | Versão inicial: truncamento, arredondamento e análise de medições (partes A e B) |
 | 1.2 | [Atividade 2](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_2.ipynb) | Simulação de difusão de velocidade: estabilidade e overflow em `float32` e `float64` |
-| 1.3 | [Atividade 3 (CN)](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_3_CN.ipynb) | Bisseção e secantes |
+| 1.3 | [Atividade 3 (CN)](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_3_CN.ipynb) | Métodos da Bisseção, Secante e de Newton |
 
 ## 2. Sistemas lineares
 
