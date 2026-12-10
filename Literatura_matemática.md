@@ -22,6 +22,7 @@ O livro *"Guia de Fórmulas Explicadas (GFE) — Volume 1"*, foi escrito por Fel
 ---
 
 Cada uma das questões aborda quatro tópicos diferentes
+
 **Tópicos**
 *De onde vem:* O por que a equação existe e qual problema a motivou. Memorável por compreensão, não por repetição.
 
@@ -34,6 +35,7 @@ Cada uma das questões aborda quatro tópicos diferentes
 ---
 
 Ao final de cada questão, o autor demonstra 3 exemplos cada um com uma dificuldade maior
+
 **Dificuldades:**
 *Dificuldade 1:* Aplicação direta: reconhecer a equação certa e substituir os dados.
 
