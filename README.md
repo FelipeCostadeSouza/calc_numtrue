@@ -15,9 +15,8 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 |:---:|---|---|
 | 1.1 | [Aula 2](Aula%202) | Link para o Colab da aula |
 | 1.2 | [Atividade 1](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/atividade1_calc_num1.ipynb) | Versão inicial: truncamento, arredondamento e análise de medições (partes A e B) |
-| 1.3 | [Atividade 1 completa](Atividade_1_completa.ipynb) | Partes A a E: erros, sensibilidade e precisão na equação de Hagen-Poiseuille |
-| 1.4 | [Atividade 2](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_2.ipynb) | Simulação de difusão de velocidade: estabilidade e overflow em `float32` e `float64` |
-| 1.5 | [Atividade 3 (CN)](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_3_CN.ipynb) | Exercícios e aplicações de Cálculo Numérico |
+| 1.3 | [Atividade 2](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_2.ipynb) | Simulação de difusão de velocidade: estabilidade e overflow em `float32` e `float64` |
+| 1.4 | [Atividade 3 (CN)](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_3_CN.ipynb) | Exercícios e aplicações de Cálculo Numérico |
 
 ## 2. Sistemas lineares
 
