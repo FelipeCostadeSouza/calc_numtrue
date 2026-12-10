@@ -23,7 +23,6 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 |:---:|---|---|
 | 2.1 | [Métodos diretos: Gauss e LU](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Sistemas_Lineares_Gauss_LU.ipynb) | Eliminação de Gauss, pivoteamento parcial, resíduo e decomposição LU |
 | 2.2 | [Tarefa Gauss](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Tarefa_Gauss.ipynb) | Atividade prática sobre métodos de eliminação de Gauss |
-| 2.3 | [Lista de exercícios (19/10)](Lista%20de%20Exercicio%2019_10.pdf) | Métodos iterativos: dominância diagonal e iterações de Gauss-Seidel |
 
 ## 3. Interpolação
 
