@@ -35,5 +35,5 @@ Truncamento, arredondamento, medidas de erro, propagação de erros, precisão n
 
 | Ordem | Arquivo | Conteúdo |
 |:---:|---|---|
-| 4.1 | [Literatura Matemática](literatura_matematica.md) | Análise matemática da habilidade do personagem Gojo de Jujutsu Kaisen |
+| 4.1 | [Literatura Matemática](literatura_matematica.md) |  |
 | 4.2 | [Atividade 5](https://github.com/FelipeCostadeSouza/calc_numtrue/blob/main/Atividade_5.ipynb) | Atividade complementar do curso |
